@@ -1,8 +1,8 @@
 {
   "current": {
-    "day": 236,
+    "day": 282,
     "year": 1105,
-    "abs": 403560
+    "abs": 403606
   },
   "wiki": "https://bartlebythecoder.github.io/bias_ccr_bot/",
   "events": [
@@ -3087,6 +3087,355 @@
         86
       ],
       "text": "Sarik found the unarmed Dr. Pearson hiding under a bed and had Tomas pull him out, keeping him alive. An unidentified man in full battle armor came down the stairs with a Gauss rifle."
+    },
+    {
+      "id": "1105-236-5",
+      "start": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "end": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "title": "Alfred comes down the stairs",
+      "type": "party",
+      "location": "Ranch / Hampton / Tutin",
+      "system": "Tutin",
+      "places": [
+        {
+          "name": "Ranch",
+          "slug": null
+        },
+        {
+          "name": "Hampton",
+          "slug": "hampton"
+        },
+        {
+          "name": "Tutin",
+          "slug": "tutin"
+        }
+      ],
+      "sessions": [
+        87
+      ],
+      "text": "Alfred, the ranch's second-in-command, was the first of three armoured gunmen down the stairs. Asher's opening bursts injured him and Isambard brought him down with one shot; his armour was too badly damaged to salvage. Beck fired a concussion round into the bedroom Duquette was thought to use, then came down the hill and entered the house."
+    },
+    {
+      "id": "1105-236-6",
+      "start": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "end": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "title": "Duquette and Genrich",
+      "type": "party",
+      "location": "Ranch / Hampton / Tutin",
+      "system": "Tutin",
+      "places": [
+        {
+          "name": "Ranch",
+          "slug": null
+        },
+        {
+          "name": "Hampton",
+          "slug": "hampton"
+        },
+        {
+          "name": "Tutin",
+          "slug": "tutin"
+        }
+      ],
+      "sessions": [
+        87
+      ],
+      "text": "Sarik spotted Duquette and Genrich upstairs. Isambard hit Duquette twice; Sky shot him down and fired twice more while he was prone, and his nanite belt could no longer keep him alive. Isaiah grappled Genrich twice and Sarik wounded him with rifle fire. Both Duquette and Genrich were killed, and Duquette's belt was recovered and identified as a nanite belt. Tomas held Dr. Pearson throughout."
+    },
+    {
+      "id": "1105-236-7",
+      "start": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "end": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "title": "The ranch is taken",
+      "type": "party",
+      "location": "Ranch / Hampton / Tutin",
+      "system": "Tutin",
+      "places": [
+        {
+          "name": "Ranch",
+          "slug": null
+        },
+        {
+          "name": "Hampton",
+          "slug": "hampton"
+        },
+        {
+          "name": "Tutin",
+          "slug": "tutin"
+        }
+      ],
+      "sessions": [
+        87
+      ],
+      "text": "Eighteen seconds after the fighting started the ranch was taken. The crew proposed looting the house, sweeping the second floor for anyone else and looking for vehicles; Beck volunteered for the sweep. None of it had been done when the session ended."
+    },
+    {
+      "id": "1105-236-8",
+      "start": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "end": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "title": "The ranch is searched",
+      "type": "party",
+      "location": "Ranch / Hampton / Tutin",
+      "system": "Tutin",
+      "places": [
+        {
+          "name": "Ranch",
+          "slug": null
+        },
+        {
+          "name": "Hampton",
+          "slug": "hampton"
+        },
+        {
+          "name": "Tutin",
+          "slug": "tutin"
+        }
+      ],
+      "sessions": [
+        88
+      ],
+      "text": "Isaiah finished off a man who was barely alive, then the crew checked for wounds and searched the property with René's help. They found gauss rifles, ammunition, combat armor, 250,000 credits in cash, a bearer bond worth another 250,000 credits, an unarmed but highly illegal pocket nuke, and complicated ranch-ownership papers. The ranch had alerted law enforcement and the subsector Navy's military police were expected to take the report seriously. After about an hour the crew chose to leave rather than search further or burn the ranch."
+    },
+    {
+      "id": "1105-236-9",
+      "start": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "end": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "title": "Withdrawal through Hampton",
+      "type": "party",
+      "location": "Hampton / Tutin",
+      "system": "Tutin",
+      "places": [
+        {
+          "name": "Hampton",
+          "slug": "hampton"
+        },
+        {
+          "name": "Tutin",
+          "slug": "tutin"
+        }
+      ],
+      "sessions": [
+        88
+      ],
+      "text": "René was left tied to a hotel bed, expecting cleaners to find him in the morning, and the crew did not revisit Sybil. They met their contact, who had planted a false lead to send the Subsector Navy elsewhere. The contact said Baltimore wanted the two nanite belts; Isambard said they had retrieved only one. The crew disagreed over handing the belts over or negotiating payment and made no decision."
+    },
+    {
+      "id": "1105-236-10",
+      "start": {
+        "day": 236,
+        "year": 1105,
+        "abs": 403560
+      },
+      "end": {
+        "day": 238,
+        "year": 1105,
+        "abs": 403562
+      },
+      "title": "Payment and departure",
+      "type": "party",
+      "location": "Hampton / Tutin / Deep space",
+      "system": "Deep space",
+      "places": [
+        {
+          "name": "Hampton",
+          "slug": "hampton"
+        },
+        {
+          "name": "Tutin",
+          "slug": "tutin"
+        },
+        {
+          "name": "Deep space",
+          "slug": null
+        }
+      ],
+      "sessions": [
+        88
+      ],
+      "text": "Sky said she had expected a share of the Orb under her Mirassol deal, and was paid 250,000 credits in digital cash. Sky, Isaiah and Tomas were each awarded 10,000 credits for their actions at the ranch; Kira received no bonus. The crew boarded the Raconteur, Isambard having fully recovered, and entered jumpspace after two days, cutting off outside contact for a week."
+    },
+    {
+      "id": "1105-238",
+      "start": {
+        "day": 238,
+        "year": 1105,
+        "abs": 403562
+      },
+      "end": {
+        "day": 245,
+        "year": 1105,
+        "abs": 403569
+      },
+      "title": "Jump to Marcolandia",
+      "type": "travel",
+      "location": "Jumpspace / Raconteur",
+      "system": "Raconteur",
+      "places": [
+        {
+          "name": "Jumpspace",
+          "slug": null
+        },
+        {
+          "name": "Raconteur",
+          "slug": "raconteur"
+        }
+      ],
+      "sessions": [
+        88
+      ],
+      "text": "During the first jump, to Marcolandia, the crew kept up their training and routines, and tensions with The Crew eased."
+    },
+    {
+      "id": "1105-245",
+      "start": {
+        "day": 245,
+        "year": 1105,
+        "abs": 403569
+      },
+      "end": {
+        "day": 247,
+        "year": 1105,
+        "abs": 403571
+      },
+      "title": "Refuel and restock at Marcolandia",
+      "type": "downtime",
+      "location": "Marcolandia",
+      "system": "Marcolandia",
+      "places": [
+        {
+          "name": "Marcolandia",
+          "slug": "marcolandia"
+        }
+      ],
+      "sessions": [
+        88
+      ],
+      "text": "The Raconteur put in at Marcolandia to refuel and restock before the next jump. The Crew's relationships shifted during the voyage: Asher became popular after making The Crew members laugh, while Sky called Isambard selfish and an embarrassment and told him to return to his stateroom. Sky and Tomas no longer enjoyed being in the same room. Isaiah and Tomas remained on good terms, as did Isambard and Kira."
+    },
+    {
+      "id": "1105-247",
+      "start": {
+        "day": 247,
+        "year": 1105,
+        "abs": 403571
+      },
+      "end": {
+        "day": 254,
+        "year": 1105,
+        "abs": 403578
+      },
+      "title": "The three tribes of the Ancients",
+      "type": "downtime",
+      "location": "Jumpspace / Raconteur",
+      "system": "Raconteur",
+      "places": [
+        {
+          "name": "Jumpspace",
+          "slug": null
+        },
+        {
+          "name": "Raconteur",
+          "slug": "raconteur"
+        }
+      ],
+      "sessions": [
+        88
+      ],
+      "text": "On the jump to Kidderminster, Beck continued speaking with Dr. Pearson. He described the three tribes of the Ancients: the Enochians, associated with artifacts involving time; the Canaanites, associated with nanites; and the Amorites, associated with pseudo-flesh and advanced AI. Scholars disagreed over whether they were three civilizations of one species or three species. Pearson specialised in Enochian artifacts and believed Enochian pyramids lay buried across the Lower Circuit. He knew nothing of Metropolis, said people claiming to be high-level Imperial secret police had taken him to the ranch for his safety but he had never been sure they were genuine, and had since been unable to contact anyone in Kidderminster or Nesvorny."
+    },
+    {
+      "id": "1105-254",
+      "start": {
+        "day": 254,
+        "year": 1105,
+        "abs": 403578
+      },
+      "end": {
+        "day": 254,
+        "year": 1105,
+        "abs": 403578
+      },
+      "title": "Dr. Pearson handed over at Kidderminster",
+      "type": "party",
+      "location": "Kidderminster",
+      "system": "Kidderminster",
+      "places": [
+        {
+          "name": "Kidderminster",
+          "slug": "kidderminster"
+        }
+      ],
+      "sessions": [
+        88
+      ],
+      "text": "At Kidderminster the crew handed Dr. Pearson over without incident and received the agreed four million credits. They gave Baltimore the ranch-ownership papers. Baltimore asked them to remain in the city to meet the Duchess and discuss future work, and they waited four weeks. The group remains divided over the belts: Asher is willing to give them to Baltimore for payment, while Beck and Sarik oppose handing them over."
+    },
+    {
+      "id": "1105-282",
+      "start": {
+        "day": 282,
+        "year": 1105,
+        "abs": 403606
+      },
+      "end": {
+        "day": 282,
+        "year": 1105,
+        "abs": 403606
+      },
+      "title": "Meet the Duchess",
+      "type": "party",
+      "location": "Kidderminster",
+      "system": "Kidderminster",
+      "places": [
+        {
+          "name": "Kidderminster",
+          "slug": "kidderminster"
+        }
+      ],
+      "sessions": [
+        88
+      ],
+      "text": "To be written up."
     }
   ]
 }
