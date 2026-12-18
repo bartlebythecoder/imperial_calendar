@@ -3411,6 +3411,188 @@
       "text": "At Kidderminster the crew handed Dr. Pearson over without incident and received the agreed four million credits. They gave Baltimore the ranch-ownership papers. Baltimore asked them to remain in the city to meet the Duchess and discuss future work, and they waited four weeks. The group remains divided over the belts: Asher is willing to give them to Baltimore for payment, while Beck and Sarik oppose handing them over."
     },
     {
+      "id": "1105-254-2",
+      "start": {
+        "day": 254,
+        "year": 1105,
+        "abs": 403578
+      },
+      "end": {
+        "day": 254,
+        "year": 1105,
+        "abs": 403578
+      },
+      "title": "Return to Kidderminster",
+      "type": "travel",
+      "location": "Kidderminster",
+      "system": "Kidderminster",
+      "places": [
+        {
+          "name": "Kidderminster",
+          "slug": "kidderminster"
+        }
+      ],
+      "sessions": [
+        89
+      ],
+      "text": "The return to Kidderminster and two jumps had cost 34,000 credits, with another 1,000 spent on Tutin; total costs through the audience were 47,000 credits, against four million available. Beck and the others had Tier 2 access, while the rest of the crew shared their suite with Tier 5 priority. Sky objected to tier-based deference. Kira mostly remained aboard the old ship while the group awaited its handover and their new ship."
+    },
+    {
+      "id": "1105-254-3",
+      "start": {
+        "day": 254,
+        "year": 1105,
+        "abs": 403578
+      },
+      "end": {
+        "day": 261,
+        "year": 1105,
+        "abs": 403585
+      },
+      "title": "Contacts and rumours in Aschheim",
+      "type": "downtime",
+      "location": "Aschheim / Kidderminster",
+      "system": "Kidderminster",
+      "places": [
+        {
+          "name": "Aschheim",
+          "slug": "aschheim"
+        },
+        {
+          "name": "Kidderminster",
+          "slug": "kidderminster"
+        }
+      ],
+      "sessions": [
+        89
+      ],
+      "text": "Beck built contacts through Elsa Fisher and met Bojana Cristiano, retired Rear Admiral Stasa Gonggon, and Sabrina. Bojana, an Imperial Black Shirt Intelligence officer, asked Beck to keep their conversation confidential. She said intelligence believed Wu Ketai had concealed the extent of simian uplift, including hyperintelligent simians, and had failed to contain them all, and reported that a simian named Augustus had rallied simians on an asteroid, broken them out, and stolen an experimental ship. Beck did not reveal the group's own hyperintelligent simians. Asher passed his mechanics course and began strength training. Sarik heard talk of the Psalmists gaining ground, then learned from two crewmen of a reported living-ship-sized vessel with biological readings, allegedly hushed up by the Red Shirts. Isambard heard that a noble from House Aledon might be imprisoned on Maseru, straining relations with the Duchess, and that a noble family sought investors to excavate a pre-Imperial human settlement on Romentino."
+    },
+    {
+      "id": "1105-261",
+      "start": {
+        "day": 261,
+        "year": 1105,
+        "abs": 403585
+      },
+      "end": {
+        "day": 268,
+        "year": 1105,
+        "abs": 403592
+      },
+      "title": "Psalmists and the SuSAG claim",
+      "type": "downtime",
+      "location": "Aschheim / Kidderminster",
+      "system": "Kidderminster",
+      "places": [
+        {
+          "name": "Aschheim",
+          "slug": "aschheim"
+        },
+        {
+          "name": "Kidderminster",
+          "slug": "kidderminster"
+        }
+      ],
+      "sessions": [
+        89
+      ],
+      "text": "Beck's contacts relayed that the Duchess's court was concerned about Psalmist activity. Beck began learning the movement's 134 lines and considered using her psychology and psionicology experience to investigate. A former SuSAG worker told her that SuSAG made illegal anti-aging drugs for the Emperor, using hormones from squid-like creatures embedded in rocks on Tutin (likely rock squids); smugglers allegedly carried the organs to a facility beyond the subsector. Beck connected the claim to her work on the anagathic drug DeLeon."
+    },
+    {
+      "id": "1105-268",
+      "start": {
+        "day": 268,
+        "year": 1105,
+        "abs": 403592
+      },
+      "end": {
+        "day": 275,
+        "year": 1105,
+        "abs": 403599
+      },
+      "title": "Wealth-management and mortgage papers",
+      "type": "finance",
+      "location": "Aschheim / Kidderminster",
+      "system": "Kidderminster",
+      "places": [
+        {
+          "name": "Aschheim",
+          "slug": "aschheim"
+        },
+        {
+          "name": "Kidderminster",
+          "slug": "kidderminster"
+        }
+      ],
+      "sessions": [
+        89
+      ],
+      "text": "The group signed wealth-management and mortgage papers with Yasmin Aksharan, choosing her and company Tukera over Ling Standard Products and Hortalez et Cie. She offered to manage their investments and mortgage, use bridge loans if warned of payment trouble, and arrange Cash Push deposits at served worlds. Beck profiled Yasmin Aksharan as honest and angry."
+    },
+    {
+      "id": "1105-275",
+      "start": {
+        "day": 275,
+        "year": 1105,
+        "abs": 403599
+      },
+      "end": {
+        "day": 281,
+        "year": 1105,
+        "abs": 403605
+      },
+      "title": "A merchant prince and a smuggler",
+      "type": "downtime",
+      "location": "Aschheim / Kidderminster",
+      "system": "Kidderminster",
+      "places": [
+        {
+          "name": "Aschheim",
+          "slug": "aschheim"
+        },
+        {
+          "name": "Kidderminster",
+          "slug": "kidderminster"
+        }
+      ],
+      "sessions": [
+        89
+      ],
+      "text": "Isambard met the wealthy merchant prince Philippe Kalpanan, who advised buying goods for their own account, keeping them aboard until a profitable market, and avoiding other people's contraband. Sarik befriended a smuggler contact, Nikita Theobald; the two ended up drinking buddies all night in a Tier 5 bar called \"The Last Call\"."
+    },
+    {
+      "id": "1105-281",
+      "start": {
+        "day": 281,
+        "year": 1105,
+        "abs": 403605
+      },
+      "end": {
+        "day": 281,
+        "year": 1105,
+        "abs": 403605
+      },
+      "title": "The Palace soirée and four offers",
+      "type": "party",
+      "location": "Aschheim / Kidderminster",
+      "system": "Kidderminster",
+      "places": [
+        {
+          "name": "Aschheim",
+          "slug": "aschheim"
+        },
+        {
+          "name": "Kidderminster",
+          "slug": "kidderminster"
+        }
+      ],
+      "sessions": [
+        89
+      ],
+      "text": "At the Duchess's Palace soirée the group mingled in the main gathering but had no access to the private back room. Brunswick called them guests of honor, announced their meeting with the Duchess the next day, and showed a video of Isambard singing on Tutin. Lady Eleanor Finch approached Asher and offered twice the going rate to discreetly deliver people and equipment to her family's working colony in La Libertad. Baroness Berry offered a map to a site in the system and a fifty-fifty split of any proceeds. Baroness Mooney sought a team to assess her family's lost mining colony there. Baron Ottokar Rancke-Madsen offered transport to board a derelict one jump from Kidderminster, with all finds to the Duchess, and warned that unauthorized entrants to La Libertad faced fire from his ships. The crew chose Berry's treasure hunt and planned to seek a pass to La Libertad."
+    },
+    {
       "id": "1105-282",
       "start": {
         "day": 282,
@@ -3422,20 +3604,24 @@
         "year": 1105,
         "abs": 403606
       },
-      "title": "Meet the Duchess",
+      "title": "Audience with Duchess Margaret",
       "type": "party",
-      "location": "Kidderminster",
+      "location": "Aschheim / Kidderminster",
       "system": "Kidderminster",
       "places": [
+        {
+          "name": "Aschheim",
+          "slug": "aschheim"
+        },
         {
           "name": "Kidderminster",
           "slug": "kidderminster"
         }
       ],
       "sessions": [
-        88
+        89
       ],
-      "text": "To be written up."
+      "text": "The team waited in a hallway with Lord Baltimore, who briefly told the Duchess what the group had done. Duchess Margaret thanked Beck, Asher, Sarik, and Isambard for their service and bravery, then asked how the court could show its appreciation. Sarik recalled that she looked just like the copy he had seen; Asher wondered how anyone had obtained her material; Beck suggested someone close to the Duchess might have been an agent, while Sarik and Isambard questioned whether she might herself be a copy. The team looked at one another."
     }
   ]
 }
